@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# IDE and test artifacts
+.idea/
+.venv/
+allure-results/
+allure-report/
